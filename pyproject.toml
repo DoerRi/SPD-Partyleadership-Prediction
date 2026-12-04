@@ -1,0 +1,34 @@
+[project]
+name = "spd-predictor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Richard-Doering", email = "richard.doering@stud.th-rosenheim.de" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "marimo>=0.26.0",
+    "matplotlib>=3.11.2",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "plotly>=7.2.0",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+spd-predictor = "spd_predictor:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ty.environment]
+python = "./.venv"

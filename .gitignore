@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Bronze layer = raw API responses (large, re-downloadable with `make data`).
+# silber/ (cleaned tables) and gold/ (graphs, scores, metrics) ARE committed so that the
+# paper can be rebuilt without re-downloading anything.
+data/bronze/
+
+# marimo session caches
+__marimo__/

@@ -1,0 +1,809 @@
+source_qid,source,target_qid,target,weight
+Q100797,Florian Pronold,Q1019029,Bärbel Kofler,3.59386
+Q100797,Florian Pronold,Q1080751,"Christian Lange (Politiker, 1964)",4.32512
+Q100797,Florian Pronold,Q121770,Martin Burkert (Politiker),2.07003
+Q100797,Florian Pronold,Q1426157,Sarah Ryglewski,2.14846
+Q100797,Florian Pronold,Q15813108,Uli Grötsch,2.3045
+Q100797,Florian Pronold,Q160902,Sigmar Gabriel,4.98252
+Q100797,Florian Pronold,Q16999706,Gabriele Preuß,2.08331
+Q100797,Florian Pronold,Q1896891,Marianne Schieder,4.06041
+Q100797,Florian Pronold,Q2154951,Rita Schwarzelühr-Sutter,3.68629
+Q100797,Florian Pronold,Q2301738,Sonja Steffen,1.48464
+Q100797,Florian Pronold,Q529526,Anette Kramme,4.46102
+Q100797,Florian Pronold,Q62810,Andrea Nahles,5.15538
+Q100797,Florian Pronold,Q97332,Barbara Hendricks (Politikerin),4.63948
+Q1016467,Burkhard Lischka,Q14943496,Karamba Diaby,3.29095
+Q1016467,Burkhard Lischka,Q15813103,Ursula Schulte,1.42558
+Q1016467,Burkhard Lischka,Q15813113,Susanne Mittag,2.68497
+Q1016467,Burkhard Lischka,Q1584809,Harald Weinberg,2.71397
+Q1016467,Burkhard Lischka,Q160902,Sigmar Gabriel,3.44611
+Q1016467,Burkhard Lischka,Q1736700,Katrin Budde,3.10767
+Q1016467,Burkhard Lischka,Q19274426,Babette Winter,2.00574
+Q1019016,Bärbel Bas,Q105676,Karl Lauterbach,3.96612
+Q1019016,Bärbel Bas,Q113994,Doris Barnett,3.1103
+Q1019016,Bärbel Bas,Q1356102,Pia Zimmermann,1.38944
+Q1019016,Bärbel Bas,Q2476158,Ulrich Kelber,3.06674
+Q1019016,Bärbel Bas,Q60673734,Nezahat Baradari,1.51847
+Q1019016,Bärbel Bas,Q792859,Aydan Özoğuz,2.98837
+Q1019016,Bärbel Bas,Q96814,Josip Juratovic,2.76441
+Q1019016,Bärbel Bas,Q96820,Johannes Kahrs,3.21773
+Q1019029,Bärbel Kofler,Q1112658,Maria Noichl,2.89651
+Q1019029,Bärbel Kofler,Q15432230,Claudia Tausend,1.25115
+Q1019029,Bärbel Kofler,Q15813124,Rainer Spiering,1.71468
+Q1019029,Bärbel Kofler,Q2163668,Rolf Mützenich,2.72761
+Q1019029,Bärbel Kofler,Q2476158,Ulrich Kelber,3.4434
+Q1019029,Bärbel Kofler,Q529526,Anette Kramme,2.73398
+Q102421,Peter Simon (Politiker),Q1083648,Christine Lambrecht,2.25386
+Q102421,Peter Simon (Politiker),Q15262812,Lars Castellucci,2.57928
+Q102421,Peter Simon (Politiker),Q15811216,Gabriele Katzmarek,2.51505
+Q102421,Peter Simon (Politiker),Q449080,Udo Bullmann,2.84084
+Q102421,Peter Simon (Politiker),Q95758,Jens Geier,2.21744
+Q102844,"Michael Müller (Politiker, 1964)",Q1083648,Christine Lambrecht,2.03051
+Q102844,"Michael Müller (Politiker, 1964)",Q1466201,Fritz Felgentreu,2.2917
+Q102844,"Michael Müller (Politiker, 1964)",Q17905,Martin Schulz,2.4806
+Q102844,"Michael Müller (Politiker, 1964)",Q2372488,Swen Schulz,2.16167
+Q102844,"Michael Müller (Politiker, 1964)",Q99660,Dietmar Woidke,2.03051
+Q1035897,Caren Marks,Q1475495,Iris Hoffmann,2.58629
+Q1035897,Caren Marks,Q15117357,Katarina Barley,3.44481
+Q1035897,Caren Marks,Q15606894,Yasmin Fahimi,3.56208
+Q1035897,Caren Marks,Q15813128,Michael Thews,0.810596
+Q1035897,Caren Marks,Q1910150,Matthias Miersch,4.5424
+Q1035897,Caren Marks,Q2154951,Rita Schwarzelühr-Sutter,2.98546
+Q1035897,Caren Marks,Q40998834,Johannes Schraps,1.82814
+Q1035897,Caren Marks,Q91081,Sören Bartol,3.17724
+Q104492,Norbert Neuser,Q15092002,Detlev Pilger,1.82814
+Q104492,Norbert Neuser,Q15434565,"Andreas Schwarz (Politiker, 1965)",1.82814
+Q104492,Norbert Neuser,Q16943361,Arne Lietz,1.79371
+Q104492,Norbert Neuser,Q1739660,Kerstin Griese,2.36778
+Q104492,Norbert Neuser,Q17905,Martin Schulz,2.23775
+Q104492,Norbert Neuser,Q449080,Udo Bullmann,2.392
+Q104492,Norbert Neuser,Q63810,Jo Leinen,2.63325
+Q104492,Norbert Neuser,Q84581,Malu Dreyer,2.44948
+Q1045665,Carsten Schneider,Q120220,Christoph Matschie,4.75324
+Q1045665,Carsten Schneider,Q15114946,Heike Baehrens,1.33102
+Q1045665,Carsten Schneider,Q1710147,Martin Gerster,3.19732
+Q1045665,Carsten Schneider,Q1806261,Lars Klingbeil,3.93331
+Q1045665,Carsten Schneider,Q19274426,Babette Winter,2.75185
+Q1045665,Carsten Schneider,Q61307,Ulla Schmidt,4.02451
+Q1045665,Carsten Schneider,Q91081,Sören Bartol,4.07135
+Q104870,Knut Fleckenstein,Q104881,Kerstin Westphal,1.60896
+Q104870,Knut Fleckenstein,Q124965,Ulrike Rodust,2.17337
+Q104870,Knut Fleckenstein,Q17905,Martin Schulz,1.98452
+Q104870,Knut Fleckenstein,Q74165,Sylvia-Yvonne Kaufmann,2.06299
+Q104870,Knut Fleckenstein,Q92274,Petra Kammerevert,1.98452
+Q104870,Knut Fleckenstein,Q95758,Jens Geier,3.02353
+Q104881,Kerstin Westphal,Q1421371,Sabine Dittmar,1.82814
+Q104881,Kerstin Westphal,Q28869827,Arndt Kohn,2.40829
+Q104881,Kerstin Westphal,Q64071790,Delara Burkhardt,1.60896
+Q104881,Kerstin Westphal,Q71660,Constanze Krehl,2.15853
+Q105676,Karl Lauterbach,Q1163453,Daniela Kolbe,2.65947
+Q105676,Karl Lauterbach,Q1223498,Dietmar Nietan,4.95632
+Q105676,Karl Lauterbach,Q1356102,Pia Zimmermann,2.13188
+Q105676,Karl Lauterbach,Q1411688,Hilde Mattheis,3.43897
+Q105676,Karl Lauterbach,Q15114946,Heike Baehrens,1.46031
+Q105676,Karl Lauterbach,Q15275916,Daniela De Ridder,1.45303
+Q105676,Karl Lauterbach,Q15434520,Sebastian Hartmann (Politiker),2.51245
+Q105676,Karl Lauterbach,Q15648956,Mahmut Özdemir,2.19218
+Q105676,Karl Lauterbach,Q15813082,Saskia Esken,3.48193
+Q105676,Karl Lauterbach,Q15813133,Martina Stamm-Fibich,0.778742
+Q105676,Karl Lauterbach,Q160902,Sigmar Gabriel,4.88999
+Q105676,Karl Lauterbach,Q1927537,Michael Gerdes,1.88933
+Q105676,Karl Lauterbach,Q40998750,Siemtje Möller,1.80595
+Q105676,Karl Lauterbach,Q62810,Andrea Nahles,4.68654
+Q1080751,"Christian Lange (Politiker, 1964)",Q1083648,Christine Lambrecht,3.91928
+Q1080751,"Christian Lange (Politiker, 1964)",Q108447,Heiko Maas,4.37029
+Q1080751,"Christian Lange (Politiker, 1964)",Q15434186,Martin Rosemann,1.86163
+Q1080751,"Christian Lange (Politiker, 1964)",Q15434300,Johannes Fechner,3.62878
+Q1080751,"Christian Lange (Politiker, 1964)",Q15813170,Jens Zimmermann (Politiker),1.32489
+Q1080751,"Christian Lange (Politiker, 1964)",Q160902,Sigmar Gabriel,3.66141
+Q1080751,"Christian Lange (Politiker, 1964)",Q477845,Nils Schmid,3.11651
+Q1080751,"Christian Lange (Politiker, 1964)",Q529526,Anette Kramme,2.95743
+Q1080751,"Christian Lange (Politiker, 1964)",Q75408,Lothar Binding,3.25454
+Q1080751,"Christian Lange (Politiker, 1964)",Q90833,Thomas Oppermann (Politiker),5.19628
+Q108173,Kirsten Lühmann,Q1379228,Eva Högl,2.30906
+Q108173,Kirsten Lühmann,Q1466201,Fritz Felgentreu,2.54239
+Q108173,Kirsten Lühmann,Q15792620,Bernd Rützel,1.12117
+Q108173,Kirsten Lühmann,Q792359,Axel Schäfer,2.51853
+Q108173,Kirsten Lühmann,Q832631,Bettina Hagedorn,2.25532
+Q108173,Kirsten Lühmann,Q96820,Johannes Kahrs,2.80695
+Q1083648,Christine Lambrecht,Q14947102,Stefan Zierke,1.67923
+Q1083648,Christine Lambrecht,Q15117357,Katarina Barley,3.76072
+Q1083648,Christine Lambrecht,Q1710147,Martin Gerster,3.63464
+Q1083648,Christine Lambrecht,Q1929074,Michael Roth (Politiker),3.81117
+Q1083648,Christine Lambrecht,Q2503159,Ute Vogt,3.88574
+Q1083648,Christine Lambrecht,Q529526,Anette Kramme,3.23108
+Q1083648,Christine Lambrecht,Q64995051,Isabel Mackensen-Geis,1.68501
+Q108447,Heiko Maas,Q15117357,Katarina Barley,5.90385
+Q108447,Heiko Maas,Q15794238,Christian Petry (Politiker),3.49232
+Q108447,Heiko Maas,Q15813137,Marcus Held,2.80411
+Q108447,Heiko Maas,Q160902,Sigmar Gabriel,7.36638
+Q108447,Heiko Maas,Q1736700,Katrin Budde,2.38716
+Q108447,Heiko Maas,Q17905,Martin Schulz,8.33347
+Q108447,Heiko Maas,Q27903982,Tiemo Wölken,3.30104
+Q108447,Heiko Maas,Q40476219,Kay Gottschalk,2.87905
+Q108447,Heiko Maas,Q60673734,Nezahat Baradari,1.34308
+Q108447,Heiko Maas,Q63810,Jo Leinen,6.98868
+Q108447,Heiko Maas,Q97332,Barbara Hendricks (Politikerin),5.24417
+Q108736,Birgit Sippel,Q15262812,Lars Castellucci,2.15797
+Q108736,Birgit Sippel,Q17905,Martin Schulz,2.18061
+Q108736,Birgit Sippel,Q1925636,Metin Hakverdi,2.15797
+Q108736,Birgit Sippel,Q449080,Udo Bullmann,2.55726
+Q108736,Birgit Sippel,Q95758,Jens Geier,2.73872
+Q109362,Niels Annen,Q1379228,Eva Högl,3.55572
+Q109362,Niels Annen,Q1404562,Michelle Müntefering,4.14295
+Q109362,Niels Annen,Q14947864,Matthias Bartke,2.98595
+Q109362,Niels Annen,Q160902,Sigmar Gabriel,5.54973
+Q109362,Niels Annen,Q1929074,Michael Roth (Politiker),5.48892
+Q109362,Niels Annen,Q2163668,Rolf Mützenich,5.52544
+Q109362,Niels Annen,Q340448,Achim Post,2.61782
+Q109362,Niels Annen,Q61053,Olaf Scholz,5.02394
+Q109521,Ingrid Arndt-Brauer,Q14943007,Dirk Wiese,2.03381
+Q109521,Ingrid Arndt-Brauer,Q15091968,Florian Post,3.59851
+Q109521,Ingrid Arndt-Brauer,Q15813103,Ursula Schulte,1.20389
+Q109521,Ingrid Arndt-Brauer,Q15813170,Jens Zimmermann (Politiker),2.2117
+Q109521,Ingrid Arndt-Brauer,Q1710147,Martin Gerster,2.12262
+Q109521,Ingrid Arndt-Brauer,Q1736530,Kathrin Vogler,1.82814
+Q109521,Ingrid Arndt-Brauer,Q40988876,Esther Dilcher,1.20306
+Q109521,Ingrid Arndt-Brauer,Q91081,Sören Bartol,2.06592
+Q1112658,Maria Noichl,Q124965,Ulrike Rodust,3.64556
+Q1112658,Maria Noichl,Q1421371,Sabine Dittmar,2.64022
+Q1112658,Maria Noichl,Q17905,Martin Schulz,2.92421
+Q1112658,Maria Noichl,Q1896891,Marianne Schieder,3.73079
+Q113994,Doris Barnett,Q1157275,Dagmar Freitag,3.89087
+Q113994,Doris Barnett,Q15433061,Gabi Weber,1.29941
+Q113994,Doris Barnett,Q15434300,Johannes Fechner,3.14058
+Q113994,Doris Barnett,Q15813082,Saskia Esken,3.37738
+Q113994,Doris Barnett,Q15813137,Marcus Held,3.41913
+Q113994,Doris Barnett,Q160902,Sigmar Gabriel,3.93439
+Q113994,Doris Barnett,Q1736645,Katja Mast,3.05578
+Q113994,Doris Barnett,Q1910150,Matthias Miersch,3.45273
+Q113994,Doris Barnett,Q64995051,Isabel Mackensen-Geis,2.32327
+Q113994,Doris Barnett,Q75408,Lothar Binding,3.57187
+Q113994,Doris Barnett,Q792859,Aydan Özoğuz,3.55089
+Q1157275,Dagmar Freitag,Q15092002,Detlev Pilger,2.12172
+Q1157275,Dagmar Freitag,Q15810123,Frank Junge,2.25219
+Q1157275,Dagmar Freitag,Q15813113,Susanne Mittag,2.45299
+Q1157275,Dagmar Freitag,Q160902,Sigmar Gabriel,3.21
+Q1157275,Dagmar Freitag,Q61307,Ulla Schmidt,4.64691
+Q1157275,Dagmar Freitag,Q90833,Thomas Oppermann (Politiker),2.76481
+Q1157275,Dagmar Freitag,Q97332,Barbara Hendricks (Politikerin),2.87012
+Q1157334,Dagmar Ziegler,Q120220,Christoph Matschie,3.48803
+Q1157334,Dagmar Ziegler,Q2369382,Susanne Melior,3.27318
+Q1157334,Dagmar Ziegler,Q62810,Andrea Nahles,2.88835
+Q1157334,Dagmar Ziegler,Q96820,Johannes Kahrs,2.8889
+Q1157334,Dagmar Ziegler,Q99660,Dietmar Woidke,4.55263
+Q1163453,Daniela Kolbe,Q120220,Christoph Matschie,3.82893
+Q1163453,Daniela Kolbe,Q1262015,Kerstin Tack,2.22722
+Q1163453,Daniela Kolbe,Q15433815,"Dagmar Schmidt (Politikerin, 1973)",1.6455
+Q1163453,Daniela Kolbe,Q15810123,Frank Junge,2.13677
+Q1163453,Daniela Kolbe,Q15813082,Saskia Esken,3.14079
+Q1163453,Daniela Kolbe,Q15813112,Susann Rüthrich,1.66399
+Q1163453,Daniela Kolbe,Q160902,Sigmar Gabriel,3.7071
+Q1163453,Daniela Kolbe,Q16943361,Arne Lietz,1.85421
+Q1163453,Daniela Kolbe,Q17117407,Jakob von Weizsäcker,1.1126
+Q1163453,Daniela Kolbe,Q340448,Achim Post,2.95263
+Q1163453,Daniela Kolbe,Q41111971,Falko Mohrs,1.78659
+Q1201319,"Detlef Müller (Politiker, 1964)",Q1490366,Gabriele Hiller-Ohm,2.79037
+Q1201319,"Detlef Müller (Politiker, 1964)",Q15792620,Bernd Rützel,1.12117
+Q1201319,"Detlef Müller (Politiker, 1964)",Q15813144,Johann Saathoff,2.60112
+Q1201319,"Detlef Müller (Politiker, 1964)",Q2154951,Rita Schwarzelühr-Sutter,3.01905
+Q1201319,"Detlef Müller (Politiker, 1964)",Q2425230,Thomas Jurk,2.97354
+Q1201319,"Detlef Müller (Politiker, 1964)",Q832631,Bettina Hagedorn,3.05659
+Q120220,Christoph Matschie,Q15606894,Yasmin Fahimi,5.625
+Q120220,Christoph Matschie,Q1584809,Harald Weinberg,2.24642
+Q120220,Christoph Matschie,Q1736530,Kathrin Vogler,1.83949
+Q120220,Christoph Matschie,Q19274426,Babette Winter,2.75185
+Q120220,Christoph Matschie,Q2425230,Thomas Jurk,3.39884
+Q120220,Christoph Matschie,Q40999425,Elisabeth Kaiser,1.76015
+Q120220,Christoph Matschie,Q96820,Johannes Kahrs,3.69045
+Q121770,Martin Burkert (Politiker),Q1357855,Ernst Dieter Rossmann,1.91502
+Q121770,Martin Burkert (Politiker),Q1421371,Sabine Dittmar,2.05093
+Q121770,Martin Burkert (Politiker),Q15793668,Carsten Träger,2.05616
+Q121770,Martin Burkert (Politiker),Q17905,Martin Schulz,2.09005
+Q121770,Martin Burkert (Politiker),Q20243187,"Uwe Schmidt (Politiker, 1966)",1.21677
+Q121770,Martin Burkert (Politiker),Q47271098,Michael Detjen,1.58769
+Q1223498,Dietmar Nietan,Q15813128,Michael Thews,1.30916
+Q1223498,Dietmar Nietan,Q160902,Sigmar Gabriel,3.23207
+Q1223498,Dietmar Nietan,Q2144834,René Röspel,3.93751
+Q1223498,Dietmar Nietan,Q2154951,Rita Schwarzelühr-Sutter,3.79716
+Q1223498,Dietmar Nietan,Q97332,Barbara Hendricks (Politikerin),3.53616
+Q124965,Ulrike Rodust,Q1357855,Ernst Dieter Rossmann,3.39861
+Q124965,Ulrike Rodust,Q1651406,Sönke Rix,4.76284
+Q124965,Ulrike Rodust,Q16999706,Gabriele Preuß,2.14098
+Q124965,Ulrike Rodust,Q95758,Jens Geier,2.17337
+Q1262015,Kerstin Tack,Q1506477,Stefan Schwartze (Politiker),2.99782
+Q1262015,Kerstin Tack,Q15114148,Bernd Westphal (Politiker),2.70397
+Q1262015,Kerstin Tack,Q1651406,Sönke Rix,2.51667
+Q1262015,Kerstin Tack,Q71534,Hubertus Heil,2.28613
+Q1283882,Edgar Franke,Q1379228,Eva Högl,3.23498
+Q1283882,Edgar Franke,Q14943007,Dirk Wiese,4.081
+Q1283882,Edgar Franke,Q15433815,"Dagmar Schmidt (Politikerin, 1973)",2.69714
+Q1283882,Edgar Franke,Q15434300,Johannes Fechner,3.01902
+Q1283882,Edgar Franke,Q15648956,Mahmut Özdemir,2.26867
+Q1283882,Edgar Franke,Q15811216,Gabriele Katzmarek,2.36748
+Q1283882,Edgar Franke,Q40919890,Josephine Ortleb,1.33326
+Q1283882,Edgar Franke,Q61307,Ulla Schmidt,2.91503
+Q1283882,Edgar Franke,Q96820,Johannes Kahrs,6.10387
+Q1356102,Pia Zimmermann,Q1584809,Harald Weinberg,1.66433
+Q1356102,Pia Zimmermann,Q160902,Sigmar Gabriel,2.69963
+Q1356102,Pia Zimmermann,Q2120880,Stephan Weil,1.63831
+Q1357855,Ernst Dieter Rossmann,Q1475495,Iris Hoffmann,3.8712
+Q1357855,Ernst Dieter Rossmann,Q1490366,Gabriele Hiller-Ohm,3.32229
+Q1357855,Ernst Dieter Rossmann,Q1555983,Gustav Herzog,4.08275
+Q1357855,Ernst Dieter Rossmann,Q1651406,Sönke Rix,3.43937
+Q1357855,Ernst Dieter Rossmann,Q75408,Lothar Binding,3.67861
+Q1379228,Eva Högl,Q1492112,Jutta Krellmann,2.54419
+Q1379228,Eva Högl,Q15041845,Martin Rabanus,2.25781
+Q1379228,Eva Högl,Q15092002,Detlev Pilger,1.72859
+Q1379228,Eva Högl,Q15120341,Ulli Nissen,2.77472
+Q1379228,Eva Högl,Q15275916,Daniela De Ridder,1.60666
+Q1379228,Eva Högl,Q15434186,Martin Rosemann,1.76725
+Q1379228,Eva Högl,Q15813142,Klaus Mindrup,2.95418
+Q1379228,Eva Högl,Q1739660,Kerstin Griese,4.04579
+Q1379228,Eva Högl,Q1925636,Metin Hakverdi,3.53204
+Q1379228,Eva Högl,Q1927604,Michael Groß (Politiker),1.78089
+Q1379228,Eva Högl,Q2020339,Oliver Kaczmarek,1.00233
+Q1379228,Eva Högl,Q27903982,Tiemo Wölken,3.24291
+Q1379228,Eva Högl,Q40919890,Josephine Ortleb,1.53562
+Q1379228,Eva Högl,Q40998033,Michael Schrodi,1.78669
+Q1379228,Eva Högl,Q40998854,Claudia Moll,1.23209
+Q1379228,Eva Högl,Q40999283,Mathias Stein,2.05781
+Q1379228,Eva Högl,Q61053,Olaf Scholz,4.71928
+Q1379228,Eva Högl,Q792359,Axel Schäfer,3.03138
+Q1379228,Eva Högl,Q90833,Thomas Oppermann (Politiker),3.62686
+Q1379228,Eva Högl,Q96820,Johannes Kahrs,4.95317
+Q1404562,Michelle Müntefering,Q1421371,Sabine Dittmar,2.53687
+Q1404562,Michelle Müntefering,Q15783337,Andreas Rimkus (Politiker),1.0782
+Q1404562,Michelle Müntefering,Q160902,Sigmar Gabriel,3.9033
+Q1404562,Michelle Müntefering,Q1806261,Lars Klingbeil,2.58078
+Q1404562,Michelle Müntefering,Q1929074,Michael Roth (Politiker),2.9112
+Q1404562,Michelle Müntefering,Q40476219,Kay Gottschalk,1.55106
+Q1407342,Svenja Schulze,Q15783337,Andreas Rimkus (Politiker),1.2136
+Q1407342,Svenja Schulze,Q1584809,Harald Weinberg,2.31408
+Q1407342,Svenja Schulze,Q1739660,Kerstin Griese,3.57004
+Q1407342,Svenja Schulze,Q17905,Martin Schulz,6.90358
+Q1407342,Svenja Schulze,Q18202322,Elvan Korkmaz,1.25611
+Q1407342,Svenja Schulze,Q1901834,Markus Töns,3.13032
+Q1407342,Svenja Schulze,Q2020339,Oliver Kaczmarek,0.792338
+Q1407342,Svenja Schulze,Q62810,Andrea Nahles,3.08256
+Q1407342,Svenja Schulze,Q95758,Jens Geier,3.36259
+Q1411688,Hilde Mattheis,Q1817709,Leni Breymaier,4.08301
+Q1411688,Hilde Mattheis,Q2020339,Oliver Kaczmarek,0.792338
+Q1411688,Hilde Mattheis,Q2503159,Ute Vogt,3.66142
+Q1411688,Hilde Mattheis,Q477845,Nils Schmid,4.14205
+Q1411688,Hilde Mattheis,Q62810,Andrea Nahles,4.36967
+Q1421371,Sabine Dittmar,Q15432230,Claudia Tausend,1.11007
+Q1421371,Sabine Dittmar,Q60673734,Nezahat Baradari,2.05093
+Q1421371,Sabine Dittmar,Q96814,Josip Juratovic,2.05093
+Q1426157,Sarah Ryglewski,Q1499562,Joachim Schuster,2.75903
+Q1426157,Sarah Ryglewski,Q15117357,Katarina Barley,3.41575
+Q1426157,Sarah Ryglewski,Q20243187,"Uwe Schmidt (Politiker, 1966)",1.78925
+Q1426157,Sarah Ryglewski,Q2163668,Rolf Mützenich,2.96902
+Q1426157,Sarah Ryglewski,Q62810,Andrea Nahles,2.43966
+Q1444160,Frank Schwabe,Q15813116,Sabine Poschmann,1.88792
+Q1444160,Frank Schwabe,Q1910150,Matthias Miersch,2.73712
+Q1444160,Frank Schwabe,Q1927604,Michael Groß (Politiker),2.72447
+Q1444160,Frank Schwabe,Q19834635,Angelika Glöckner,1.93303
+Q1444160,Frank Schwabe,Q2503159,Ute Vogt,3.62163
+Q1444160,Frank Schwabe,Q40998992,Helge Lindh,2.72607
+Q1444160,Frank Schwabe,Q61053,Olaf Scholz,3.11161
+Q1466201,Fritz Felgentreu,Q15433139,Thomas Hitschler,2.76079
+Q1466201,Fritz Felgentreu,Q160902,Sigmar Gabriel,2.91549
+Q1466201,Fritz Felgentreu,Q1806261,Lars Klingbeil,2.99871
+Q1466201,Fritz Felgentreu,Q19279839,Franziska Giffey,5.26679
+Q1466201,Fritz Felgentreu,Q40999031,Wiebke Esdar,1.85337
+Q1466201,Fritz Felgentreu,Q61307,Ulla Schmidt,2.97881
+Q1475495,Iris Hoffmann,Q1490366,Gabriele Hiller-Ohm,2.72389
+Q1475495,Iris Hoffmann,Q2144834,René Röspel,3.36905
+Q1475495,Iris Hoffmann,Q75194,Ismail Ertug,2.36431
+Q1475495,Iris Hoffmann,Q91081,Sören Bartol,2.97616
+Q1490366,Gabriele Hiller-Ohm,Q1506477,Stefan Schwartze (Politiker),2.02573
+Q1490366,Gabriele Hiller-Ohm,Q15114982,Ulrike Bahr,2.27293
+Q1490366,Gabriele Hiller-Ohm,Q15120341,Ulli Nissen,2.76417
+Q1490366,Gabriele Hiller-Ohm,Q1555983,Gustav Herzog,3.31638
+Q1490366,Gabriele Hiller-Ohm,Q15811213,Gabriela Heinrich,1.32176
+Q1490366,Gabriele Hiller-Ohm,Q15813112,Susann Rüthrich,1.58076
+Q1490366,Gabriele Hiller-Ohm,Q15813144,Johann Saathoff,2.98192
+Q1490366,Gabriele Hiller-Ohm,Q160902,Sigmar Gabriel,4.15216
+Q1490366,Gabriele Hiller-Ohm,Q1710147,Martin Gerster,3.47957
+Q1490366,Gabriele Hiller-Ohm,Q1927537,Michael Gerdes,2.73109
+Q1490366,Gabriele Hiller-Ohm,Q40998854,Claudia Moll,1.23209
+Q1490366,Gabriele Hiller-Ohm,Q61053,Olaf Scholz,3.7966
+Q1490366,Gabriele Hiller-Ohm,Q832631,Bettina Hagedorn,3.61029
+Q1492112,Jutta Krellmann,Q1584809,Harald Weinberg,2.01167
+Q1492112,Jutta Krellmann,Q160902,Sigmar Gabriel,2.23988
+Q1492112,Jutta Krellmann,Q1736530,Kathrin Vogler,1.80711
+Q1492112,Jutta Krellmann,Q61053,Olaf Scholz,1.99912
+Q1492112,Jutta Krellmann,Q62810,Andrea Nahles,1.82128
+Q14943007,Dirk Wiese,Q15091968,Florian Post,1.63214
+Q14943007,Dirk Wiese,Q15117357,Katarina Barley,3.6856
+Q14943007,Dirk Wiese,Q15613500,Dennis Rohde,1.49981
+Q14943007,Dirk Wiese,Q15813116,Sabine Poschmann,1.92072
+Q14943007,Dirk Wiese,Q160902,Sigmar Gabriel,4.51118
+Q14943007,Dirk Wiese,Q1677754,Wolfgang Hellmich (Politiker),3.15073
+Q14943007,Dirk Wiese,Q2434972,Timon Gremmels,2.23542
+Q14943007,Dirk Wiese,Q40988876,Esther Dilcher,1.50003
+Q14943007,Dirk Wiese,Q62810,Andrea Nahles,2.97286
+Q14943496,Karamba Diaby,Q1560111,Gülistan Yüksel,2.15787
+Q14943496,Karamba Diaby,Q160902,Sigmar Gabriel,2.93237
+Q14943496,Karamba Diaby,Q17905,Martin Schulz,3.71525
+Q14943496,Karamba Diaby,Q19834635,Angelika Glöckner,1.83617
+Q14943496,Karamba Diaby,Q40476219,Kay Gottschalk,1.55106
+Q14943496,Karamba Diaby,Q61053,Olaf Scholz,2.99384
+Q14943496,Karamba Diaby,Q792859,Aydan Özoğuz,3.85802
+Q14946405,Karl-Heinz Brunner,Q14947864,Matthias Bartke,2.18009
+Q14946405,Karl-Heinz Brunner,Q15091968,Florian Post,2.05237
+Q14946405,Karl-Heinz Brunner,Q15432230,Claudia Tausend,1.0558
+Q14946405,Karl-Heinz Brunner,Q1677754,Wolfgang Hellmich (Politiker),2.70586
+Q14946405,Karl-Heinz Brunner,Q1896891,Marianne Schieder,2.3927
+Q14946405,Karl-Heinz Brunner,Q96820,Johannes Kahrs,3.22915
+Q14947102,Stefan Zierke,Q15117357,Katarina Barley,1.77612
+Q14947102,Stefan Zierke,Q15813119,Rita Hagl-Kehl,1.73508
+Q14947102,Stefan Zierke,Q15813124,Rainer Spiering,1.63253
+Q14947102,Stefan Zierke,Q529526,Anette Kramme,1.67923
+Q14947102,Stefan Zierke,Q832631,Bettina Hagedorn,1.73191
+Q14947864,Matthias Bartke,Q15432230,Claudia Tausend,1.03854
+Q14947864,Matthias Bartke,Q15433815,"Dagmar Schmidt (Politikerin, 1973)",1.99648
+Q14947864,Matthias Bartke,Q15792620,Bernd Rützel,0.816851
+Q14947864,Matthias Bartke,Q15813114,Svenja Stadler,1.60837
+Q14947864,Matthias Bartke,Q2301738,Sonja Steffen,1.51915
+Q14947864,Matthias Bartke,Q61053,Olaf Scholz,6.5174
+Q14947864,Matthias Bartke,Q792859,Aydan Özoğuz,3.37737
+Q14947864,Matthias Bartke,Q96820,Johannes Kahrs,5.13449
+Q14947864,Matthias Bartke,Q971774,Peter Tschentscher,3.76137
+Q1499562,Joachim Schuster,Q15811216,Gabriele Katzmarek,1.82814
+Q1499562,Joachim Schuster,Q20243187,"Uwe Schmidt (Politiker, 1966)",1.29569
+Q1499562,Joachim Schuster,Q2163668,Rolf Mützenich,1.84879
+Q1499562,Joachim Schuster,Q63810,Jo Leinen,2.62857
+Q1499562,Joachim Schuster,Q95758,Jens Geier,1.72551
+Q15027363,Arno Klare,Q15273689,"Bernhard Daldrup (Politiker, 1956)",3.18675
+Q15027363,Arno Klare,Q15434520,Sebastian Hartmann (Politiker),2.85699
+Q15027363,Arno Klare,Q15794238,Christian Petry (Politiker),2.49451
+Q15027363,Arno Klare,Q15806072,Dirk Heidenblut,1.67915
+Q15027363,Arno Klare,Q15806084,Dirk Vöpel,4.012
+Q15027363,Arno Klare,Q15813119,Rita Hagl-Kehl,3.03959
+Q15027363,Arno Klare,Q160902,Sigmar Gabriel,3.92374
+Q15027363,Arno Klare,Q2789935,Nina Scheer,3.69507
+Q15041845,Martin Rabanus,Q1791033,Sascha Raabe,2.24063
+Q15041845,Martin Rabanus,Q1929074,Michael Roth (Politiker),2.80321
+Q15041845,Martin Rabanus,Q2434972,Timon Gremmels,1.80252
+Q15041845,Martin Rabanus,Q61307,Ulla Schmidt,3.11495
+Q15041845,Martin Rabanus,Q62810,Andrea Nahles,2.57759
+Q1506477,Stefan Schwartze (Politiker),Q15120341,Ulli Nissen,2.05871
+Q1506477,Stefan Schwartze (Politiker),Q15813111,Udo Schiefner,1.16187
+Q1506477,Stefan Schwartze (Politiker),Q15813133,Martina Stamm-Fibich,1.24499
+Q1506477,Stefan Schwartze (Politiker),Q1806261,Lars Klingbeil,3.2903
+Q1506477,Stefan Schwartze (Politiker),Q2503159,Ute Vogt,2.02573
+Q1506477,Stefan Schwartze (Politiker),Q40919890,Josephine Ortleb,1.63532
+Q15091968,Florian Post,Q15813144,Johann Saathoff,1.63214
+Q15091968,Florian Post,Q15813170,Jens Zimmermann (Politiker),1.94583
+Q15091968,Florian Post,Q41111971,Falko Mohrs,1.39666
+Q15092002,Detlev Pilger,Q1710147,Martin Gerster,2.0624
+Q15092002,Detlev Pilger,Q792359,Axel Schäfer,2.0624
+Q15114148,Bernd Westphal (Politiker),Q15811216,Gabriele Katzmarek,2.24954
+Q15114148,Bernd Westphal (Politiker),Q1677754,Wolfgang Hellmich (Politiker),2.33867
+Q15114148,Bernd Westphal (Politiker),Q2475804,Ulrich Freese,2.64292
+Q15114148,Bernd Westphal (Politiker),Q2789935,Nina Scheer,2.35891
+Q15114946,Heike Baehrens,Q15120341,Ulli Nissen,1.38529
+Q15114946,Heike Baehrens,Q15434186,Martin Rosemann,2.5238
+Q15114946,Heike Baehrens,Q15792620,Bernd Rützel,0.816851
+Q15114946,Heike Baehrens,Q15806072,Dirk Heidenblut,1.40309
+Q15114946,Heike Baehrens,Q15813133,Martina Stamm-Fibich,0.778742
+Q15114982,Ulrike Bahr,Q1910150,Matthias Miersch,2.11555
+Q15114982,Ulrike Bahr,Q2163668,Rolf Mützenich,2.27293
+Q15114982,Ulrike Bahr,Q2789935,Nina Scheer,2.69039
+Q15114982,Ulrike Bahr,Q65437,"Bernd Lange (Politiker, 1955)",2.08933
+Q15117357,Katarina Barley,Q15613500,Dennis Rohde,1.62849
+Q15117357,Katarina Barley,Q15792684,Bettina Müller (Politikerin),1.93151
+Q15117357,Katarina Barley,Q15813114,Svenja Stadler,1.60837
+Q15117357,Katarina Barley,Q15813137,Marcus Held,3.68761
+Q15117357,Katarina Barley,Q1736700,Katrin Budde,3.02128
+Q15117357,Katarina Barley,Q17905,Martin Schulz,4.98038
+Q15117357,Katarina Barley,Q1925636,Metin Hakverdi,2.68096
+Q15117357,Katarina Barley,Q19274426,Babette Winter,1.91803
+Q15117357,Katarina Barley,Q1929074,Michael Roth (Politiker),4.72367
+Q15117357,Katarina Barley,Q2020339,Oliver Kaczmarek,1.00233
+Q15117357,Katarina Barley,Q2163668,Rolf Mützenich,3.69685
+Q15117357,Katarina Barley,Q2301738,Sonja Steffen,1.48464
+Q15117357,Katarina Barley,Q2372488,Swen Schulz,2.73664
+Q15117357,Katarina Barley,Q2789935,Nina Scheer,3.71924
+Q15117357,Katarina Barley,Q449080,Udo Bullmann,2.89117
+Q15117357,Katarina Barley,Q529526,Anette Kramme,3.13861
+Q15117357,Katarina Barley,Q54934102,Gabriele Bischoff,2.36355
+Q15117357,Katarina Barley,Q62810,Andrea Nahles,6.88292
+Q15117357,Katarina Barley,Q63810,Jo Leinen,4.32982
+Q15117357,Katarina Barley,Q64071790,Delara Burkhardt,2.9742
+Q15117357,Katarina Barley,Q71534,Hubertus Heil,6.00591
+Q15117357,Katarina Barley,Q72845,Manuela Schwesig,4.76566
+Q15117357,Katarina Barley,Q84581,Malu Dreyer,4.77112
+Q15120341,Ulli Nissen,Q2503159,Ute Vogt,2.88764
+Q15120341,Ulli Nissen,Q792359,Axel Schäfer,2.83444
+Q15120341,Ulli Nissen,Q95758,Jens Geier,2.76148
+Q15262812,Lars Castellucci,Q15433139,Thomas Hitschler,2.78569
+Q15262812,Lars Castellucci,Q15811216,Gabriele Katzmarek,2.90189
+Q15262812,Lars Castellucci,Q1739660,Kerstin Griese,3.01231
+Q15262812,Lars Castellucci,Q1929074,Michael Roth (Politiker),3.9407
+Q15262812,Lars Castellucci,Q2503159,Ute Vogt,3.98228
+Q15262812,Lars Castellucci,Q40998033,Michael Schrodi,1.8191
+Q15262812,Lars Castellucci,Q43464224,Marja-Liisa Völlers,2.33648
+Q15262812,Lars Castellucci,Q477845,Nils Schmid,3.51183
+Q15273689,"Bernhard Daldrup (Politiker, 1956)",Q15813082,Saskia Esken,2.59681
+Q15273689,"Bernhard Daldrup (Politiker, 1956)",Q15813103,Ursula Schulte,1.20279
+Q15273689,"Bernhard Daldrup (Politiker, 1956)",Q1739660,Kerstin Griese,2.37294
+Q15273689,"Bernhard Daldrup (Politiker, 1956)",Q1929074,Michael Roth (Politiker),2.38682
+Q15273689,"Bernhard Daldrup (Politiker, 1956)",Q40998854,Claudia Moll,1.12131
+Q15273689,"Bernhard Daldrup (Politiker, 1956)",Q62810,Andrea Nahles,2.50021
+Q15275916,Daniela De Ridder,Q15813124,Rainer Spiering,2.54276
+Q15275916,Daniela De Ridder,Q27903982,Tiemo Wölken,2.08261
+Q15275916,Daniela De Ridder,Q74191,Evelyne Gebhardt,1.53436
+Q15432230,Claudia Tausend,Q15813108,Uli Grötsch,1.0558
+Q15433061,Gabi Weber,Q15806084,Dirk Vöpel,1.38514
+Q15433061,Gabi Weber,Q160902,Sigmar Gabriel,1.29941
+Q15433061,Gabi Weber,Q2503159,Ute Vogt,2.18912
+Q15433061,Gabi Weber,Q96820,Johannes Kahrs,1.38514
+Q15433139,Thomas Hitschler,Q15434520,Sebastian Hartmann (Politiker),3.07791
+Q15433139,Thomas Hitschler,Q1555983,Gustav Herzog,2.86461
+Q15433139,Thomas Hitschler,Q15793668,Carsten Träger,3.50328
+Q15433139,Thomas Hitschler,Q1806261,Lars Klingbeil,2.83756
+Q15433139,Thomas Hitschler,Q40998992,Helge Lindh,1.92772
+Q15433139,Thomas Hitschler,Q43464224,Marja-Liisa Völlers,2.33143
+Q15433139,Thomas Hitschler,Q64995051,Isabel Mackensen-Geis,2.25976
+Q15433815,"Dagmar Schmidt (Politikerin, 1973)",Q2434972,Timon Gremmels,1.55848
+Q15433815,"Dagmar Schmidt (Politikerin, 1973)",Q449080,Udo Bullmann,3.45973
+Q15433815,"Dagmar Schmidt (Politikerin, 1973)",Q91081,Sören Bartol,1.7869
+Q15434186,Martin Rosemann,Q15813137,Marcus Held,2.10374
+Q15434186,Martin Rosemann,Q1927537,Michael Gerdes,2.25955
+Q15434300,Johannes Fechner,Q15648956,Mahmut Özdemir,2.53975
+Q15434300,Johannes Fechner,Q15806072,Dirk Heidenblut,1.98239
+Q15434300,Johannes Fechner,Q15813170,Jens Zimmermann (Politiker),1.32489
+Q15434300,Johannes Fechner,Q1736645,Katja Mast,3.27836
+Q15434300,Johannes Fechner,Q1910150,Matthias Miersch,3.16577
+Q15434300,Johannes Fechner,Q2503159,Ute Vogt,3.35858
+Q15434496,Cansel Kiziltepe,Q15811213,Gabriela Heinrich,2.03496
+Q15434496,Cansel Kiziltepe,Q160902,Sigmar Gabriel,1.97872
+Q15434496,Cansel Kiziltepe,Q54934102,Gabriele Bischoff,1.43725
+Q15434496,Cansel Kiziltepe,Q62810,Andrea Nahles,1.51104
+Q15434496,Cansel Kiziltepe,Q72845,Manuela Schwesig,1.63253
+Q15434520,Sebastian Hartmann (Politiker),Q15806084,Dirk Vöpel,2.26037
+Q15434520,Sebastian Hartmann (Politiker),Q1806261,Lars Klingbeil,2.6235
+Q15434520,Sebastian Hartmann (Politiker),Q18202322,Elvan Korkmaz,1.20023
+Q15434520,Sebastian Hartmann (Politiker),Q1929074,Michael Roth (Politiker),3.01948
+Q15434565,"Andreas Schwarz (Politiker, 1965)",Q15794238,Christian Petry (Politiker),2.35841
+Q15434565,"Andreas Schwarz (Politiker, 1965)",Q1710147,Martin Gerster,2.04013
+Q15434565,"Andreas Schwarz (Politiker, 1965)",Q2476158,Ulrich Kelber,2.48802
+Q15434565,"Andreas Schwarz (Politiker, 1965)",Q792359,Axel Schäfer,2.48802
+Q1555983,Gustav Herzog,Q15811216,Gabriele Katzmarek,2.35258
+Q1555983,Gustav Herzog,Q15813124,Rainer Spiering,1.96143
+Q1555983,Gustav Herzog,Q1651406,Sönke Rix,2.04435
+Q1555983,Gustav Herzog,Q1791033,Sascha Raabe,2.85838
+Q1555983,Gustav Herzog,Q75408,Lothar Binding,3.20609
+Q1555983,Gustav Herzog,Q832631,Bettina Hagedorn,3.14605
+Q1555983,Gustav Herzog,Q91081,Sören Bartol,3.17135
+Q1560111,Gülistan Yüksel,Q15810123,Frank Junge,1.84787
+Q1560111,Gülistan Yüksel,Q15813111,Udo Schiefner,2.0642
+Q1560111,Gülistan Yüksel,Q160902,Sigmar Gabriel,1.74083
+Q1560111,Gülistan Yüksel,Q1817709,Leni Breymaier,1.93049
+Q15606894,Yasmin Fahimi,Q160902,Sigmar Gabriel,4.43073
+Q15606894,Yasmin Fahimi,Q1910150,Matthias Miersch,3.16159
+Q15606894,Yasmin Fahimi,Q62810,Andrea Nahles,4.40447
+Q15613500,Dennis Rohde,Q1910150,Matthias Miersch,1.60664
+Q15613500,Dennis Rohde,Q43464224,Marja-Liisa Völlers,1.84223
+Q15613500,Dennis Rohde,Q65437,"Bernd Lange (Politiker, 1955)",1.46901
+Q15648956,Mahmut Özdemir,Q15806072,Dirk Heidenblut,1.68542
+Q15648956,Mahmut Özdemir,Q1710147,Martin Gerster,2.21796
+Q15648956,Mahmut Özdemir,Q1739660,Kerstin Griese,2.19218
+Q15783337,Andreas Rimkus (Politiker),Q1677754,Wolfgang Hellmich (Politiker),1.2136
+Q15783337,Andreas Rimkus (Politiker),Q1739660,Kerstin Griese,1.03285
+Q15783337,Andreas Rimkus (Politiker),Q92274,Petra Kammerevert,1.2136
+Q15792620,Bernd Rützel,Q832631,Bettina Hagedorn,1.12117
+Q15792684,Bettina Müller (Politikerin),Q15806072,Dirk Heidenblut,1.71058
+Q15792684,Bettina Müller (Politikerin),Q160902,Sigmar Gabriel,2.10445
+Q15792684,Bettina Müller (Politikerin),Q1791033,Sascha Raabe,3.10507
+Q15792684,Bettina Müller (Politikerin),Q1910150,Matthias Miersch,1.87611
+Q15792684,Bettina Müller (Politikerin),Q1929074,Michael Roth (Politiker),3.25409
+Q15793668,Carsten Träger,Q15794238,Christian Petry (Politiker),2.74413
+Q15793668,Carsten Träger,Q15813114,Svenja Stadler,1.72626
+Q15793668,Carsten Träger,Q1710147,Martin Gerster,4.06045
+Q15793668,Carsten Träger,Q17905,Martin Schulz,3.41822
+Q15793668,Carsten Träger,Q1806261,Lars Klingbeil,3.03335
+Q15793668,Carsten Träger,Q40998992,Helge Lindh,1.92772
+Q15793668,Carsten Träger,Q75194,Ismail Ertug,2.66948
+Q15794238,Christian Petry (Politiker),Q15811213,Gabriela Heinrich,1.11213
+Q15794238,Christian Petry (Politiker),Q1710147,Martin Gerster,2.69221
+Q15794238,Christian Petry (Politiker),Q19834635,Angelika Glöckner,3.11383
+Q15806072,Dirk Heidenblut,Q15813116,Sabine Poschmann,1.62037
+Q15806072,Dirk Heidenblut,Q2789935,Nina Scheer,1.84114
+Q15806072,Dirk Heidenblut,Q40988876,Esther Dilcher,1.04492
+Q15806084,Dirk Vöpel,Q1806261,Lars Klingbeil,2.60798
+Q15806084,Dirk Vöpel,Q19279839,Franziska Giffey,2.29476
+Q15806084,Dirk Vöpel,Q96820,Johannes Kahrs,2.73943
+Q15810123,Frank Junge,Q2789935,Nina Scheer,2.05355
+Q15810123,Frank Junge,Q72845,Manuela Schwesig,3.4732
+Q15811213,Gabriela Heinrich,Q1584809,Harald Weinberg,1.9161
+Q15811213,Gabriela Heinrich,Q1710147,Martin Gerster,1.32176
+Q15811216,Gabriele Katzmarek,Q1927604,Michael Groß (Politiker),2.52211
+Q15813082,Saskia Esken,Q2475804,Ulrich Freese,2.24049
+Q15813082,Saskia Esken,Q2476158,Ulrich Kelber,3.50705
+Q15813082,Saskia Esken,Q2789935,Nina Scheer,3.50671
+Q15813082,Saskia Esken,Q40999283,Mathias Stein,2.09673
+Q15813082,Saskia Esken,Q41111971,Falko Mohrs,2.96659
+Q15813082,Saskia Esken,Q71660,Constanze Krehl,2.46328
+Q15813082,Saskia Esken,Q74191,Evelyne Gebhardt,2.18799
+Q15813103,Ursula Schulte,Q2163668,Rolf Mützenich,1.42558
+Q15813103,Ursula Schulte,Q792359,Axel Schäfer,1.42558
+Q15813108,Uli Grötsch,Q1739660,Kerstin Griese,2.38332
+Q15813108,Uli Grötsch,Q17905,Martin Schulz,2.50714
+Q15813108,Uli Grötsch,Q20243187,"Uwe Schmidt (Politiker, 1966)",1.21677
+Q15813108,Uli Grötsch,Q529526,Anette Kramme,2.05608
+Q15813108,Uli Grötsch,Q71534,Hubertus Heil,2.38836
+Q15813111,Udo Schiefner,Q15813133,Martina Stamm-Fibich,1.12117
+Q15813111,Udo Schiefner,Q1584809,Harald Weinberg,1.37186
+Q15813111,Udo Schiefner,Q1739660,Kerstin Griese,2.0642
+Q15813111,Udo Schiefner,Q832631,Bettina Hagedorn,1.38609
+Q15813112,Susann Rüthrich,Q61307,Ulla Schmidt,1.55127
+Q15813112,Susann Rüthrich,Q71660,Constanze Krehl,2.05093
+Q15813112,Susann Rüthrich,Q792859,Aydan Özoğuz,1.70207
+Q15813113,Susanne Mittag,Q160902,Sigmar Gabriel,2.90847
+Q15813113,Susanne Mittag,Q1806261,Lars Klingbeil,2.28713
+Q15813113,Susanne Mittag,Q2475804,Ulrich Freese,2.24049
+Q15813114,Svenja Stadler,Q2372488,Swen Schulz,1.60837
+Q15813114,Svenja Stadler,Q792859,Aydan Özoğuz,1.60837
+Q15813116,Sabine Poschmann,Q160902,Sigmar Gabriel,1.90012
+Q15813116,Sabine Poschmann,Q19274426,Babette Winter,1.49805
+Q15813119,Rita Hagl-Kehl,Q15813142,Klaus Mindrup,2.81913
+Q15813119,Rita Hagl-Kehl,Q1929074,Michael Roth (Politiker),2.15359
+Q15813119,Rita Hagl-Kehl,Q61053,Olaf Scholz,2.66786
+Q15813119,Rita Hagl-Kehl,Q62810,Andrea Nahles,2.91698
+Q15813124,Rainer Spiering,Q62810,Andrea Nahles,2.06681
+Q15813128,Michael Thews,Q1896891,Marianne Schieder,1.32958
+Q15813128,Michael Thews,Q19274426,Babette Winter,1.30916
+Q15813128,Michael Thews,Q20243187,"Uwe Schmidt (Politiker, 1966)",1.82814
+Q15813133,Martina Stamm-Fibich,Q1584809,Harald Weinberg,1.50009
+Q15813137,Marcus Held,Q1791033,Sascha Raabe,2.86919
+Q15813137,Marcus Held,Q84581,Malu Dreyer,4.37295
+Q15813142,Klaus Mindrup,Q160902,Sigmar Gabriel,4.03796
+Q15813142,Klaus Mindrup,Q2372488,Swen Schulz,2.66596
+Q15813142,Klaus Mindrup,Q2789935,Nina Scheer,2.69148
+Q15813144,Johann Saathoff,Q160902,Sigmar Gabriel,2.91329
+Q15813144,Johann Saathoff,Q1806261,Lars Klingbeil,4.62901
+Q15813144,Johann Saathoff,Q1927537,Michael Gerdes,1.73762
+Q15813144,Johann Saathoff,Q2144834,René Röspel,2.91329
+Q15813144,Johann Saathoff,Q2301738,Sonja Steffen,2.24049
+Q15813144,Johann Saathoff,Q40998750,Siemtje Möller,2.62731
+Q15813144,Johann Saathoff,Q96820,Johannes Kahrs,3.07738
+Q15813170,Jens Zimmermann (Politiker),Q160902,Sigmar Gabriel,2.50172
+Q1584809,Harald Weinberg,Q1736530,Kathrin Vogler,2.71155
+Q1584809,Harald Weinberg,Q72845,Manuela Schwesig,2.2812
+Q160902,Sigmar Gabriel,Q1736700,Katrin Budde,3.92463
+Q160902,Sigmar Gabriel,Q17905,Martin Schulz,11.1091
+Q160902,Sigmar Gabriel,Q1806261,Lars Klingbeil,8.61876
+Q160902,Sigmar Gabriel,Q1910150,Matthias Miersch,3.67705
+Q160902,Sigmar Gabriel,Q1927537,Michael Gerdes,1.73762
+Q160902,Sigmar Gabriel,Q1929074,Michael Roth (Politiker),5.39591
+Q160902,Sigmar Gabriel,Q2120880,Stephan Weil,8.20988
+Q160902,Sigmar Gabriel,Q2144834,René Röspel,3.31572
+Q160902,Sigmar Gabriel,Q2154951,Rita Schwarzelühr-Sutter,3.79023
+Q160902,Sigmar Gabriel,Q40998750,Siemtje Möller,2.30839
+Q160902,Sigmar Gabriel,Q40998834,Johannes Schraps,1.52389
+Q160902,Sigmar Gabriel,Q40999031,Wiebke Esdar,1.92717
+Q160902,Sigmar Gabriel,Q61053,Olaf Scholz,7.0385
+Q160902,Sigmar Gabriel,Q61307,Ulla Schmidt,5.23856
+Q160902,Sigmar Gabriel,Q71534,Hubertus Heil,5.08174
+Q160902,Sigmar Gabriel,Q90833,Thomas Oppermann (Politiker),12.0919
+Q160902,Sigmar Gabriel,Q96820,Johannes Kahrs,9.31076
+Q160902,Sigmar Gabriel,Q97332,Barbara Hendricks (Politikerin),9.62283
+Q1651406,Sönke Rix,Q1739660,Kerstin Griese,2.00394
+Q1677754,Wolfgang Hellmich (Politiker),Q1739660,Kerstin Griese,2.82345
+Q1677754,Wolfgang Hellmich (Politiker),Q1806261,Lars Klingbeil,3.0064
+Q1677754,Wolfgang Hellmich (Politiker),Q18202322,Elvan Korkmaz,1.4661
+Q1677754,Wolfgang Hellmich (Politiker),Q40998750,Siemtje Möller,1.7664
+Q1677754,Wolfgang Hellmich (Politiker),Q43464224,Marja-Liisa Völlers,2.26464
+Q1677754,Wolfgang Hellmich (Politiker),Q96820,Johannes Kahrs,2.52007
+Q16943361,Arne Lietz,Q17117407,Jakob von Weizsäcker,1.75956
+Q16943361,Arne Lietz,Q449080,Udo Bullmann,1.72508
+Q16943361,Arne Lietz,Q90833,Thomas Oppermann (Politiker),1.7214
+Q16999706,Gabriele Preuß,Q17905,Martin Schulz,2.22617
+Q16999706,Gabriele Preuß,Q64071790,Delara Burkhardt,2.06311
+Q16999706,Gabriele Preuß,Q75194,Ismail Ertug,3.93595
+Q16999729,Dietmar Köster,Q17905,Martin Schulz,3.52461
+Q16999729,Dietmar Köster,Q27903982,Tiemo Wölken,2.12307
+Q16999729,Dietmar Köster,Q40999031,Wiebke Esdar,2.03051
+Q16999729,Dietmar Köster,Q74165,Sylvia-Yvonne Kaufmann,3.56677
+Q16999729,Dietmar Köster,Q92274,Petra Kammerevert,3.46038
+Q16999729,Dietmar Köster,Q95758,Jens Geier,2.56552
+Q1710147,Martin Gerster,Q1896891,Marianne Schieder,3.65865
+Q1710147,Martin Gerster,Q2503159,Ute Vogt,7.20872
+Q17117407,Jakob von Weizsäcker,Q40999425,Elisabeth Kaiser,1.64506
+Q17117407,Jakob von Weizsäcker,Q75408,Lothar Binding,1.73394
+Q17117407,Jakob von Weizsäcker,Q90833,Thomas Oppermann (Politiker),1.1126
+Q17117409,Martina Werner (Politikerin),Q2163668,Rolf Mützenich,1.79207
+Q17117409,Martina Werner (Politikerin),Q2434972,Timon Gremmels,6.33839
+Q17117409,Martina Werner (Politikerin),Q65437,"Bernd Lange (Politiker, 1955)",3.17317
+Q17117409,Martina Werner (Politikerin),Q75408,Lothar Binding,2.45691
+Q17117409,Martina Werner (Politikerin),Q95758,Jens Geier,2.19375
+Q1736530,Kathrin Vogler,Q1806261,Lars Klingbeil,1.64414
+Q1736645,Katja Mast,Q1817709,Leni Breymaier,2.60028
+Q1736645,Katja Mast,Q2503159,Ute Vogt,3.93289
+Q1736645,Katja Mast,Q477845,Nils Schmid,3.04349
+Q1736645,Katja Mast,Q97332,Barbara Hendricks (Politikerin),3.18717
+Q1736700,Katrin Budde,Q2425230,Thomas Jurk,2.01195
+Q1736700,Katrin Budde,Q90833,Thomas Oppermann (Politiker),3.13821
+Q1739660,Kerstin Griese,Q1929074,Michael Roth (Politiker),4.37801
+Q1739660,Kerstin Griese,Q2163668,Rolf Mützenich,3.57372
+Q1739660,Kerstin Griese,Q2476158,Ulrich Kelber,3.6205
+Q1739660,Kerstin Griese,Q40974942,Manja Schüle,2.24767
+Q1739660,Kerstin Griese,Q40998033,Michael Schrodi,2.10562
+Q1739660,Kerstin Griese,Q40998992,Helge Lindh,3.21997
+Q1739660,Kerstin Griese,Q62810,Andrea Nahles,5.25623
+Q1739660,Kerstin Griese,Q71534,Hubertus Heil,5.44619
+Q1739660,Kerstin Griese,Q832631,Bettina Hagedorn,4.05012
+Q1739660,Kerstin Griese,Q91081,Sören Bartol,3.19437
+Q17905,Martin Schulz,Q1901834,Markus Töns,2.38966
+Q17905,Martin Schulz,Q19274426,Babette Winter,1.73884
+Q17905,Martin Schulz,Q19279839,Franziska Giffey,4.32487
+Q17905,Martin Schulz,Q40998854,Claudia Moll,1.82157
+Q17905,Martin Schulz,Q47271098,Michael Detjen,1.4406
+Q17905,Martin Schulz,Q61307,Ulla Schmidt,6.47215
+Q17905,Martin Schulz,Q63810,Jo Leinen,4.9826
+Q17905,Martin Schulz,Q65437,"Bernd Lange (Politiker, 1955)",4.4513
+Q17905,Martin Schulz,Q74165,Sylvia-Yvonne Kaufmann,6.43454
+Q17905,Martin Schulz,Q84581,Malu Dreyer,3.77479
+Q17905,Martin Schulz,Q92274,Petra Kammerevert,4.07807
+Q17905,Martin Schulz,Q95758,Jens Geier,3.47976
+Q17905,Martin Schulz,Q96820,Johannes Kahrs,6.21504
+Q1791033,Sascha Raabe,Q1910150,Matthias Miersch,3.03422
+Q1791033,Sascha Raabe,Q96820,Johannes Kahrs,3.03808
+Q1806261,Lars Klingbeil,Q1910150,Matthias Miersch,3.73024
+Q1806261,Lars Klingbeil,Q40919890,Josephine Ortleb,1.83254
+Q1806261,Lars Klingbeil,Q40998033,Michael Schrodi,1.61241
+Q1806261,Lars Klingbeil,Q61053,Olaf Scholz,7.45835
+Q1806261,Lars Klingbeil,Q62810,Andrea Nahles,6.36552
+Q1806261,Lars Klingbeil,Q91081,Sören Bartol,3.49774
+Q1806261,Lars Klingbeil,Q95758,Jens Geier,3.58844
+Q1806261,Lars Klingbeil,Q96820,Johannes Kahrs,7.82637
+Q1817709,Leni Breymaier,Q2503159,Ute Vogt,3.43899
+Q1817709,Leni Breymaier,Q477845,Nils Schmid,4.29286
+Q1817709,Leni Breymaier,Q54934102,Gabriele Bischoff,2.56684
+Q18202322,Elvan Korkmaz,Q61307,Ulla Schmidt,1.58266
+Q18202322,Elvan Korkmaz,Q71534,Hubertus Heil,1.30916
+Q1896891,Marianne Schieder,Q2301738,Sonja Steffen,1.61376
+Q1896891,Marianne Schieder,Q2503159,Ute Vogt,3.33252
+Q1896891,Marianne Schieder,Q41111971,Falko Mohrs,1.26948
+Q1896891,Marianne Schieder,Q75194,Ismail Ertug,2.26244
+Q1896891,Marianne Schieder,Q96820,Johannes Kahrs,3.73476
+Q1901834,Markus Töns,Q2163668,Rolf Mützenich,2.39073
+Q1901834,Markus Töns,Q54934102,Gabriele Bischoff,2.11172
+Q1901834,Markus Töns,Q63810,Jo Leinen,2.74899
+Q1910150,Matthias Miersch,Q2163668,Rolf Mützenich,3.47999
+Q1910150,Matthias Miersch,Q2503159,Ute Vogt,6.4647
+Q1925636,Metin Hakverdi,Q28869827,Arndt Kohn,2.29476
+Q1925636,Metin Hakverdi,Q792859,Aydan Özoğuz,3.25275
+Q1925636,Metin Hakverdi,Q96820,Johannes Kahrs,2.82994
+Q1925636,Metin Hakverdi,Q971774,Peter Tschentscher,2.58007
+Q1927604,Michael Groß (Politiker),Q40999283,Mathias Stein,1.83988
+Q1927604,Michael Groß (Politiker),Q75408,Lothar Binding,1.82938
+Q19279839,Franziska Giffey,Q1929074,Michael Roth (Politiker),3.71115
+Q19279839,Franziska Giffey,Q54934102,Gabriele Bischoff,2.18132
+Q19279839,Franziska Giffey,Q71534,Hubertus Heil,3.21363
+Q19279839,Franziska Giffey,Q72845,Manuela Schwesig,2.94557
+Q1929074,Michael Roth (Politiker),Q40998033,Michael Schrodi,2.84512
+Q1929074,Michael Roth (Politiker),Q62810,Andrea Nahles,5.17736
+Q1929074,Michael Roth (Politiker),Q792859,Aydan Özoğuz,4.21913
+Q19834635,Angelika Glöckner,Q40999283,Mathias Stein,2.25587
+Q19834635,Angelika Glöckner,Q47271098,Michael Detjen,1.82814
+Q2020339,Oliver Kaczmarek,Q449080,Udo Bullmann,0.792338
+Q2120880,Stephan Weil,Q43464224,Marja-Liisa Völlers,2.58862
+Q2120880,Stephan Weil,Q61053,Olaf Scholz,3.92871
+Q2120880,Stephan Weil,Q84581,Malu Dreyer,5.06424
+Q2120880,Stephan Weil,Q97332,Barbara Hendricks (Politikerin),3.05338
+Q2144834,René Röspel,Q2476158,Ulrich Kelber,4.03587
+Q2144834,René Röspel,Q340448,Achim Post,2.90602
+Q2144834,René Röspel,Q832631,Bettina Hagedorn,3.40029
+Q2154951,Rita Schwarzelühr-Sutter,Q75408,Lothar Binding,3.26755
+Q2154951,Rita Schwarzelühr-Sutter,Q97332,Barbara Hendricks (Politikerin),3.74719
+Q2163668,Rolf Mützenich,Q2372488,Swen Schulz,2.89823
+Q2163668,Rolf Mützenich,Q2476158,Ulrich Kelber,3.37087
+Q2369382,Susanne Melior,Q40974942,Manja Schüle,2.11939
+Q2369382,Susanne Melior,Q74165,Sylvia-Yvonne Kaufmann,2.30412
+Q2369382,Susanne Melior,Q75194,Ismail Ertug,2.87821
+Q2369382,Susanne Melior,Q99660,Dietmar Woidke,3.7283
+Q2372488,Swen Schulz,Q75408,Lothar Binding,2.73746
+Q2372488,Swen Schulz,Q832631,Bettina Hagedorn,2.742
+Q2372488,Swen Schulz,Q91081,Sören Bartol,2.768
+Q2425230,Thomas Jurk,Q72845,Manuela Schwesig,3.4732
+Q2425230,Thomas Jurk,Q96820,Johannes Kahrs,2.04983
+Q2434972,Timon Gremmels,Q40988876,Esther Dilcher,1.20306
+Q2434972,Timon Gremmels,Q75408,Lothar Binding,2.2203
+Q2475804,Ulrich Freese,Q47271098,Michael Detjen,2.30904
+Q2475804,Ulrich Freese,Q99660,Dietmar Woidke,2.65184
+Q2476158,Ulrich Kelber,Q40999031,Wiebke Esdar,1.90834
+Q2476158,Ulrich Kelber,Q91081,Sören Bartol,3.27075
+Q2503159,Ute Vogt,Q2789935,Nina Scheer,3.26003
+Q2503159,Ute Vogt,Q40999425,Elisabeth Kaiser,1.63313
+Q2503159,Ute Vogt,Q477845,Nils Schmid,6.51661
+Q2503159,Ute Vogt,Q65437,"Bernd Lange (Politiker, 1955)",2.98681
+Q2503159,Ute Vogt,Q75408,Lothar Binding,4.65007
+Q2503159,Ute Vogt,Q96814,Josip Juratovic,2.49819
+Q2503159,Ute Vogt,Q96820,Johannes Kahrs,4.98507
+Q2503159,Ute Vogt,Q97332,Barbara Hendricks (Politikerin),5.40607
+Q2789935,Nina Scheer,Q62810,Andrea Nahles,5.61646
+Q27903982,Tiemo Wölken,Q61053,Olaf Scholz,2.99649
+Q27903982,Tiemo Wölken,Q63810,Jo Leinen,3.54098
+Q27903982,Tiemo Wölken,Q64995051,Isabel Mackensen-Geis,2.32171
+Q27903982,Tiemo Wölken,Q71660,Constanze Krehl,2.73657
+Q27903982,Tiemo Wölken,Q95758,Jens Geier,3.99941
+Q28869827,Arndt Kohn,Q449080,Udo Bullmann,1.89871
+Q28869827,Arndt Kohn,Q65437,"Bernd Lange (Politiker, 1955)",2.0924
+Q28869827,Arndt Kohn,Q74165,Sylvia-Yvonne Kaufmann,2.10107
+Q340448,Achim Post,Q40998834,Johannes Schraps,1.5262
+Q340448,Achim Post,Q40998992,Helge Lindh,2.08632
+Q340448,Achim Post,Q71534,Hubertus Heil,3.30966
+Q340448,Achim Post,Q792359,Axel Schäfer,3.63487
+Q40476219,Kay Gottschalk,Q61053,Olaf Scholz,1.79161
+Q40476219,Kay Gottschalk,Q792859,Aydan Özoğuz,1.72284
+Q40919890,Josephine Ortleb,Q63810,Jo Leinen,2.24049
+Q40974942,Manja Schüle,Q61053,Olaf Scholz,2.65671
+Q40974942,Manja Schüle,Q65437,"Bernd Lange (Politiker, 1955)",2.19517
+Q40974942,Manja Schüle,Q71534,Hubertus Heil,2.42755
+Q40988876,Esther Dilcher,Q54934102,Gabriele Bischoff,1.20306
+Q40998750,Siemtje Möller,Q43464224,Marja-Liisa Völlers,1.76098
+Q40998834,Johannes Schraps,Q40998992,Helge Lindh,1.82771
+Q40998834,Johannes Schraps,Q43464224,Marja-Liisa Völlers,1.5995
+Q40998854,Claudia Moll,Q61307,Ulla Schmidt,1.50568
+Q40998992,Helge Lindh,Q74191,Evelyne Gebhardt,1.89678
+Q40999031,Wiebke Esdar,Q43464224,Marja-Liisa Völlers,2.17436
+Q40999283,Mathias Stein,Q64071790,Delara Burkhardt,2.07364
+Q40999283,Mathias Stein,Q832631,Bettina Hagedorn,2.45103
+Q40999425,Elisabeth Kaiser,Q63810,Jo Leinen,2.03051
+Q40999425,Elisabeth Kaiser,Q71534,Hubertus Heil,1.94904
+Q41111971,Falko Mohrs,Q96820,Johannes Kahrs,1.49769
+Q43464224,Marja-Liisa Völlers,Q96814,Josip Juratovic,2.55261
+Q449080,Udo Bullmann,Q47271098,Michael Detjen,1.20016
+Q449080,Udo Bullmann,Q63810,Jo Leinen,3.39313
+Q449080,Udo Bullmann,Q64071790,Delara Burkhardt,2.88545
+Q449080,Udo Bullmann,Q74165,Sylvia-Yvonne Kaufmann,4.14739
+Q449080,Udo Bullmann,Q92274,Petra Kammerevert,2.60187
+Q449080,Udo Bullmann,Q95758,Jens Geier,3.47372
+Q529526,Anette Kramme,Q61053,Olaf Scholz,3.95248
+Q54934102,Gabriele Bischoff,Q62810,Andrea Nahles,2.01472
+Q60673734,Nezahat Baradari,Q832631,Bettina Hagedorn,1.33337
+Q60673734,Nezahat Baradari,Q90833,Thomas Oppermann (Politiker),1.59302
+Q61053,Olaf Scholz,Q62810,Andrea Nahles,8.01517
+Q61053,Olaf Scholz,Q71534,Hubertus Heil,4.7941
+Q61053,Olaf Scholz,Q792859,Aydan Özoğuz,5.85707
+Q61053,Olaf Scholz,Q832631,Bettina Hagedorn,5.18603
+Q61053,Olaf Scholz,Q96820,Johannes Kahrs,5.9746
+Q61053,Olaf Scholz,Q971774,Peter Tschentscher,7.32413
+Q61307,Ulla Schmidt,Q96820,Johannes Kahrs,5.09886
+Q61307,Ulla Schmidt,Q97332,Barbara Hendricks (Politikerin),7.58423
+Q62810,Andrea Nahles,Q64071790,Delara Burkhardt,3.99428
+Q62810,Andrea Nahles,Q71534,Hubertus Heil,7.01392
+Q62810,Andrea Nahles,Q72845,Manuela Schwesig,4.49321
+Q62810,Andrea Nahles,Q792859,Aydan Özoğuz,4.9196
+Q62810,Andrea Nahles,Q90833,Thomas Oppermann (Politiker),4.60147
+Q62810,Andrea Nahles,Q96814,Josip Juratovic,3.50026
+Q62810,Andrea Nahles,Q97332,Barbara Hendricks (Politikerin),6.60066
+Q63810,Jo Leinen,Q64071790,Delara Burkhardt,2.60989
+Q63810,Jo Leinen,Q65437,"Bernd Lange (Politiker, 1955)",3.87035
+Q63810,Jo Leinen,Q71660,Constanze Krehl,2.51722
+Q63810,Jo Leinen,Q74165,Sylvia-Yvonne Kaufmann,7.31346
+Q63810,Jo Leinen,Q74191,Evelyne Gebhardt,2.14252
+Q64071790,Delara Burkhardt,Q92274,Petra Kammerevert,2.53876
+Q64995051,Isabel Mackensen-Geis,Q84581,Malu Dreyer,3.02962
+Q65437,"Bernd Lange (Politiker, 1955)",Q74165,Sylvia-Yvonne Kaufmann,5.22115
+Q71660,Constanze Krehl,Q74165,Sylvia-Yvonne Kaufmann,5.41541
+Q71660,Constanze Krehl,Q95758,Jens Geier,3.45792
+Q72845,Manuela Schwesig,Q792859,Aydan Özoğuz,3.70498
+Q72845,Manuela Schwesig,Q84581,Malu Dreyer,4.28642
+Q72845,Manuela Schwesig,Q99660,Dietmar Woidke,3.10696
+Q74165,Sylvia-Yvonne Kaufmann,Q74191,Evelyne Gebhardt,2.2982
+Q74165,Sylvia-Yvonne Kaufmann,Q99660,Dietmar Woidke,3.28798
+Q74191,Evelyne Gebhardt,Q95758,Jens Geier,2.4792
+Q792859,Aydan Özoğuz,Q96820,Johannes Kahrs,4.00661
+Q792859,Aydan Özoğuz,Q971774,Peter Tschentscher,5.00622
+Q832631,Bettina Hagedorn,Q96820,Johannes Kahrs,3.71183
+Q90833,Thomas Oppermann (Politiker),Q96820,Johannes Kahrs,4.46046
+Q90833,Thomas Oppermann (Politiker),Q97332,Barbara Hendricks (Politikerin),4.76335
+Q92274,Petra Kammerevert,Q95758,Jens Geier,2.92659
+Q96814,Josip Juratovic,Q96820,Johannes Kahrs,2.72851
+Q96820,Johannes Kahrs,Q971774,Peter Tschentscher,3.19833
